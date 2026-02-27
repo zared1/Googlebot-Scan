@@ -4,8 +4,6 @@ A minimal Python script that compares a webpage’s response when accessed as a 
 
 This tool helps detect potential **User-Agent based content differences**, such as cloaking or bot-specific access control mechanisms.
 
-Designed for lab/educational use only — **do not** run this against systems you don’t own or have explicit permission to test.
-
 ## Features
 
 * Sends HTTP requests using two different User-Agents:
